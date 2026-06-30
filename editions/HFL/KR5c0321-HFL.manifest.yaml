@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0321/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0321/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 指歸集
+  date: '2015-08-29 00:56:05.284905'
+  source:
+    repository: kanripo
+    path: KR5c0321
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0321_000-HFL.yaml, hash: 'sha256:56d565634c561b3f744b3b7f44d5486d12d2a9761c4631fcb9d26d2aabb8a199'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0321_000-HFL.markers.yaml, hash: 'sha256:8df44a5efe81b8b30d597efefed1748e254a002087ee5af8b5e2dc0f21cf7088'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0321_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 3610
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:b29c1fcccc5c59702df45c4a26fe0ce79376473421560d41be33b46e334fb4db
